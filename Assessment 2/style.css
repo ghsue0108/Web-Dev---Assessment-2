@@ -1,0 +1,127 @@
+*{
+    margin:0px;
+    padding:0px;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+.navbar{
+    background-color:#5498ba;
+    padding: 17px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center; 
+}
+
+.navbar .logo{
+    font-size:30px;
+    color: #fff;
+
+}
+.navbar ul{
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+.navbar ul li a{
+    color:#fff;
+    text-decoration: none;
+    font-size:18px;
+    font-weight:bold;
+}
+.navbar ul li a:hover{
+    color: #1a3340;
+}
+.guide{
+    height: 100vh;
+    background-image: url(/images/cybsec.jpg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    color: #fff;
+    text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000;
+}
+
+.guide h1{
+    font-size: 53px;
+    text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000;
+}
+
+.guide p{
+    font-size: 18px;
+    margin:20px 0px;
+    text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000;
+}
+
+.guide .btn{
+    display: flex;
+    padding: 12px 20px;
+    background-color: #5498ba;
+    color: #fff;
+    font-size: 18px;
+    letter-spacing: 1px;
+    text-decoration:none;
+    border-radius: 5px;
+    transition:0.3s ease;
+    text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000;
+
+}
+
+.guide .btn:hover{
+    background-color: #fff;
+    color:#1a3340;
+}
+
+.checker{
+    height: 100vh;
+    background-image: url(/images/cybsec.jpg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    color: #fff;
+}
+
+.checker h1{
+    font-size: 53px;
+    text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000;
+}
+
+.checker .btn2{
+    display: flex;
+    padding: 12px 20px;
+    background-color: #5498ba;
+    color: #fff;
+    font-size: 18px;
+    letter-spacing: 1px;
+    text-decoration:none;
+    border-radius: 5px;
+    transition:0.3s ease;
+
+}
+
+.checker .btn2:hover{
+    background-color: #fff;
+    color:#1a3340;
+}
+
+
+.checker #results {
+    width: 300px;
+    padding: 20px;
+    background-color: #2d629a;
+    border: 1px solid #110135;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    text-align: center;
+    font-size: 18px;
+}

@@ -1,0 +1,18 @@
+[
+    {
+    "site": "Facebook",
+    "year": 2021,
+    "leakedData": ["Emails", "Phone numbers"],
+    "risk": "High",
+    "affectedEmails": ["test@email.com", "user@gmail.com"],
+    "description": "Large-scale data scrape exposed user profiles."
+    },
+    {
+    "site": "LinkedIn",
+    "year": 2020,
+    "leakedData": ["Emails"],
+    "risk": "Medium",
+    "affectedEmails": ["example@gmail.com", "test@email.com"],
+    "description": "User data collected and sold online."
+    }
+]
